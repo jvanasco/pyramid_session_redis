@@ -43,8 +43,10 @@ if TYPE_CHECKING:
     # from pyramid.response import Response  # webob has stubs; pyramid does not
 
 
-__VERSION__ = "2.0.0"
-
+# NOTE: if you are going to have a version string, it really should be __version__
+#       It is the far more common convention
+__version__ = "2.0.0"
+__VERSION__ = __version__  # keeping this for backward compat.
 
 # ==============================================================================
 
