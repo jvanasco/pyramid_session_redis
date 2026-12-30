@@ -7,7 +7,6 @@
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'pyramid-session-redis'
-# copyright = '2026, Jonathan Vanasco'
 author = "Jonathan Vanasco and contributors"
 
 # Pull the version from the source:
