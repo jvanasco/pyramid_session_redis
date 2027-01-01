@@ -1,6 +1,9 @@
 Changelog
 =========
 
+* 2.0.1 (2027.01.01)
+  * generate github documentation, thank to @ChrisBarker-NOAA
+
 * 2.0 (2026.11.12)
   * There are numerous potential breaking changes.
   * Support for Python 3.9 and below is deprecated and will be removed in the next release.
